@@ -29,7 +29,6 @@ internal class TrailerGenerator(MediaCatalog media)
         while (!_usedCuts.Add(string.Join('|', names)) && attempts < CutAttempts);
 
         _usedClips.UnionWith(names);
-
         trailer.PreviewName = names.OrderBy(name => _lastPreview.GetValueOrDefault(name))
             .ThenByDescending(name => media.Profile(name).PreviewWeight)
             .First();

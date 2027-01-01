@@ -8,9 +8,9 @@ builder.Services.AddSingleton<LocalizationService>();
 builder.Services.AddSingleton<MovieGenerator>();
 builder.Services.AddSingleton<MediaCatalog>();
 builder.Services.AddSingleton<ScoreComposer>();
+builder.Services.AddSingleton<VideoRenderer>();
 
 var app = builder.Build();
-app.Services.GetRequiredService<ScoreComposer>();
 app.UseStaticFiles();
 app.MapRazorPages();
 app.MapControllers();

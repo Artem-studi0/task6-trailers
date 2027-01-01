@@ -1,0 +1,12 @@
+**
+!Task6/
+!Task6/**
+**/bin/
+**/obj/
+**/.vs/
+**/.env*
+**/secrets.json
+**/appsettings.*.json
+**/*.pfx
+**/*.pem
+**/*.key

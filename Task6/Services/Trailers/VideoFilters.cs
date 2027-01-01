@@ -41,8 +41,8 @@ internal static class VideoFilters
     {
         int count = trailer.Clips.Count;
         var fade = Invariant($"fade=in:d=0.15,fade=out:st={trailer.TitleStart - .24:0.###}:d=0.24");
-        var card = $",tpad=stop={Trailer.TitleFrames}:color=0x0b1118";
-        return $"[cut{count - 1}]format=yuv420p,{Grade(trailer.ColorGrade)},{fade}{card},ass=titles.ass[video]";
+        var card = Invariant($"color=c=0x0b1118:s=1280x720:r={Fps}:d={Trailer.TitleFrames / (double)Fps:0.######},setsar=1[card]");
+        return $"[cut{count - 1}]format=yuv420p,{Grade(trailer.ColorGrade)},{fade},setpts=PTS-STARTPTS[footage];{card};[footage][card]concat=n=2:v=1:a=0,fps={Fps},ass=titles.ass[video]";
     }
 
     private static string Grade(string grade) => grade switch

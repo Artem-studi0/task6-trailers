@@ -47,7 +47,6 @@ internal class StoryGenerator(LocaleData locale)
         _titles.Add(title);
 
         var shots = story.Shots.Select(shot => shot with { Caption = Format(shot.Caption) }).ToArray();
-        return new MovieStory(story.Genre, title, Format(story.Description), shots,
-            locale.StyleByGenre[story.Genre], story.MusicStyle);
+        return new MovieStory(story.Genre, title, Format(story.Description), shots, locale.StyleByGenre[story.Genre], story.MusicStyle);
     }
 }

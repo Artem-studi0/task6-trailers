@@ -35,7 +35,12 @@
     "seedError": "Der Startwert konnte nicht erzeugt werden. Bitte erneut versuchen.",
     "trailerError": "Der Trailer konnte nicht abgespielt werden.",
     "credits": "Bild- und Tonquellen",
-    "rendering": "Trailer wird erstellt…"
+    "rendering": "Trailer wird geladen…",
+    "resumeTrailer": "Trailer abspielen",
+    "pauseTrailer": "Trailer pausieren",
+    "seekTrailer": "Trailerposition",
+    "muteTrailer": "Ton stummschalten",
+    "unmuteTrailer": "Ton einschalten"
   },
   "AgeRatings": [
     0,

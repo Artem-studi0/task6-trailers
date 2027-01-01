@@ -83,7 +83,20 @@
 </footer>
 
 <dialog id="trailer" class="p-0 border-0 overflow-hidden text-white" data-hint="trailer" aria-label="@labels["trailer"]">
-    <video class="d-block w-100 h-100" controls playsinline preload="none"></video>
+    <div class="trailer-visual">
+        <video class="trailer-layer" muted playsinline preload="none"></video>
+        <video class="trailer-layer" muted playsinline preload="none"></video>
+        <div class="trailer-caption" hidden></div>
+        <div class="trailer-title" hidden>
+            <strong></strong><span></span>
+        </div>
+    </div>
+    <div class="trailer-controls" hidden>
+        <button type="button" class="btn btn-sm text-white trailer-play" data-hint="resumeTrailer" aria-label="@labels["resumeTrailer"]"><i class="bi bi-play-fill"></i></button>
+        <input class="form-range trailer-progress" type="range" min="0" max="1" step="0.05" value="0" data-hint="seekTrailer" aria-label="@labels["seekTrailer"]" />
+        <span class="trailer-time small">0:00</span>
+        <button type="button" class="btn btn-sm text-white trailer-mute" data-hint="muteTrailer" aria-label="@labels["muteTrailer"]"><i class="bi bi-volume-up-fill"></i></button>
+    </div>
     <div class="trailer-status position-absolute top-0 start-0 w-100 h-100 align-items-center justify-content-center" role="status" hidden>
         <span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span><span></span>
     </div>

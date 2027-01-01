@@ -46,7 +46,6 @@ internal class MusicArrangement(MusicStyle style, Random random)
         var cuts = Enumerable.Range(1, trailer.Clips.Count - 1).Select(trailer.Time).ToArray();
         for (int i = 1; i < count; i++)
         {
-            // По возможности меняем аккорд вместе с кадром.
             double ideal = trailer.TitleStart * i / count;
             double near = cuts.MinBy(t => Math.Abs(t - ideal));
             times[i] = Math.Abs(near - ideal) < .75 && near > times[i - 1] + 1.5 ? near : ideal;

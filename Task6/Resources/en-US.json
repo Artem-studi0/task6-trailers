@@ -35,7 +35,12 @@
     "seedError": "Could not generate a seed. Please try again.",
     "trailerError": "Could not play trailer.",
     "credits": "Video and audio credits",
-    "rendering": "Preparing trailer…"
+    "rendering": "Loading trailer…",
+    "resumeTrailer": "Play trailer",
+    "pauseTrailer": "Pause trailer",
+    "seekTrailer": "Trailer progress",
+    "muteTrailer": "Mute",
+    "unmuteTrailer": "Unmute"
   },
   "AgeRatings": [
     0,

@@ -44,7 +44,6 @@ public class MediaCatalog
         return names;
     }
 
-    // Если для финала есть только один клип, его нельзя занять в начале.
     private bool CanFinish(Shot[] shots, int index, HashSet<string> selected)
     {
         if (index == shots.Length) return true;

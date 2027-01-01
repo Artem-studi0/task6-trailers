@@ -29,7 +29,7 @@ internal class TrailerGenerator(MediaCatalog media)
         while (!_usedCuts.Add(string.Join('|', names)) && attempts < CutAttempts);
 
         _usedClips.UnionWith(names);
-
+        // Сначала берём свободную обложку, иначе ту, которую дольше всего не показывали.
         trailer.PreviewName = names.OrderBy(name => _lastPreview.GetValueOrDefault(name))
             .ThenByDescending(name => media.Profile(name).PreviewWeight)
             .First();
@@ -70,6 +70,7 @@ internal class TrailerGenerator(MediaCatalog media)
         if (frames < shots.Length * min || frames > shots.Length * max)
             throw new InvalidDataException("Shot durations do not fit the cut.");
 
+        // Сцены с длинной подписью держим на экране дольше.
         var weights = shots.Select(shot => 1 + Math.Min(shot.Caption.Length, 48) / 18d + random.NextDouble() * .35).ToArray();
         int remaining = frames - min * shots.Length;
         double total = weights.Sum();

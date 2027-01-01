@@ -1,0 +1,60 @@
+@model Task6.Pages.IndexModel
+@{
+    var labels = Model.Labels;
+    var settings = Model.Settings;
+    int position = 0;
+}
+
+@foreach (var movie in Model.Catalog.Movies)
+{
+    var trailer = movie.Trailer;
+    position++;
+    <tbody>
+        <tr class="movie">
+            <td class="number text-end text-body-secondary">@movie.Index</td>
+            <th scope="row" class="title">
+                <button class="movie-toggle bg-transparent border-0 p-0 text-start fw-semibold" aria-expanded="false">@movie.Title <i class="bi bi-chevron-down small ms-1"></i></button>
+            </th>
+            <td class="genre">@movie.Genre</td>
+            <td class="cast text-body-secondary">@string.Join(", ", movie.Actors)</td>
+            <td class="year text-end">@movie.Year</td>
+        </tr>
+        <tr class="details">
+            <td colspan="5" class="p-0">
+                <div class="movie-details row row-cols-1 row-cols-lg-3 g-3 m-0 px-2 pb-3">
+                    <div>
+                        <button class="preview position-relative w-100 p-0 border-0 rounded overflow-hidden text-white" aria-label="@labels["play"] @movie.Title"
+                                data-url="/api/movies/trailer?locale=@settings.Locale&amp;seed=@settings.Seed&amp;page=@settings.Page&amp;position=@position">
+                            <img class="img-fluid w-100" src="@trailer.PreviewUrl" alt="" loading="lazy" width="640" height="360" />
+                            <i class="bi bi-play-circle position-absolute top-50 start-50 translate-middle fs-1"></i>
+                            <span class="position-absolute bottom-0 start-0 w-100 text-start fw-semibold">@movie.Title</span>
+                            <time class="badge text-bg-dark position-absolute top-0 end-0 m-2">0:@Math.Round(trailer.Duration).ToString("00")</time>
+                        </button>
+                    </div>
+                    <div class="about">
+                        <h2 class="h6">@labels["about"]</h2>
+                        <p>@movie.Description</p>
+                        <p>@labels["director"] <strong class="director">@movie.Director</strong></p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <span><i class="bi bi-clock"></i> @movie.Duration @labels["minutes"]</span>
+                            <span class="border rounded px-1">@movie.AgeRating+</span>
+                            <span><i class="bi bi-hand-thumbs-up"></i> @labels["likes"] <strong class="likes">@movie.Likes</strong></span>
+                        </div>
+                    </div>
+                    <div class="reviews">
+                        <h2 class="h6">@labels["reviews"] <span class="text-secondary">@movie.Reviews.Count</span></h2>
+                        @if (movie.Reviews.Count == 0)
+                        {
+                            <p>@labels["noReviews"]</p>
+                        }
+                        @foreach (var review in movie.Reviews)
+                        {
+                            <strong>@review.Author</strong>
+                            <p>@review.Text</p>
+                        }
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+}

@@ -1,0 +1,1925 @@
+{
+  "DisplayName": "Deutsch (Deutschland)",
+  "BogusLocale": "de",
+  "Labels": {
+    "catalog": "Filmkatalog",
+    "view": "Ansicht",
+    "table": "Tabelle",
+    "gallery": "Galerie",
+    "settings": "Einstellungen",
+    "language": "Sprache und Region",
+    "seed": "Startwert",
+    "randomSeed": "Zufälliger Startwert",
+    "likesPerMovie": "Likes pro Film",
+    "reviewsPerMovie": "Rezensionen pro Film",
+    "title": "Titel",
+    "genre": "Genre",
+    "cast": "Besetzung",
+    "year": "Jahr",
+    "pages": "Katalogseiten",
+    "previous": "Zurück",
+    "page": "Seite",
+    "next": "Weiter",
+    "about": "Über den Film",
+    "director": "Regie",
+    "minutes": "Min.",
+    "likes": "Gefällt mir",
+    "reviews": "Rezensionen",
+    "noReviews": "Noch keine Rezensionen.",
+    "play": "Trailer abspielen für",
+    "trailer": "Trailer",
+    "close": "Trailer schließen",
+    "loading": "Wird geladen…",
+    "retry": "Erneut versuchen",
+    "loadError": "Filme konnten nicht geladen werden.",
+    "seedError": "Der Startwert konnte nicht erzeugt werden. Bitte erneut versuchen.",
+    "trailerError": "Der Trailer konnte nicht abgespielt werden.",
+    "credits": "Bild- und Tonquellen",
+    "rendering": "Trailer wird erstellt…"
+  },
+  "AgeRatings": [
+    0,
+    6,
+    12,
+    16,
+    18
+  ],
+  "Reviews": [
+    "Schon die erste Einstellung von „{title}“ hat mich neugierig gemacht.",
+    "Auf dem Heimweg hatte ich noch das letzte Bild vor Augen.",
+    "{director} lässt den Figuren Zeit. Gerade die leisen Szenen haben mir gefallen.",
+    "Der Mittelteil zieht sich etwas, aber das Ende entschädigt dafür.",
+    "Allein wegen der Tonspur würde ich mir „{title}“ noch einmal ansehen.",
+    "Wunderschöne Bilder. Bei der Geschichte hätte ich mir etwas mehr Mut gewünscht.",
+    "Die Nebenrollen haben mir fast am besten gefallen.",
+    "Der Trailer hat zu viel verraten. Ein paar schöne Überraschungen blieben trotzdem.",
+    "Immer wenn ich dachte, jetzt ist alles klar, kam eine neue Wendung.",
+    "Die Gespräche klingen so natürlich, als säße man mit am Tisch.",
+    "Einige Szenen hätten kürzer sein können. Die letzten zehn Minuten waren großartig.",
+    "Die Musik setzt genau im richtigen Moment aus.",
+    "Beim zweiten Mal hat mir „{title}“ noch besser gefallen.",
+    "Manche Entscheidungen der Figuren konnte ich kaum verstehen. Mitgefiebert habe ich trotzdem.",
+    "Die Kostüme und die Kulissen erzählen eine eigene Geschichte.",
+    "{director} erzeugt mit kleinen Details eine erstaunliche Spannung.",
+    "Mit diesen Figuren hätte ich gern noch eine Stunde verbracht.",
+    "Die Grundidee ist toll, die letzte Wendung kam mir zu plötzlich.",
+    "Ich wusste vor dem Kinobesuch fast nichts über „{title}“. Zum Glück!",
+    "Die Hauptdarstellerin trägt den ganzen Film.",
+    "Ich brauchte eine Weile, um in die Geschichte zu finden. Dann verging die Zeit wie im Flug.",
+    "Die Kamera bleibt angenehm nah an den Figuren.",
+    "Über das Ende haben wir beim Abendessen noch lange diskutiert.",
+    "Ein starker Anfang und ein schönes Finale. Dazwischen bleiben ein paar Fragen offen.",
+    "Die Wärme von „{title}“ hat mich überrascht.",
+    "Die besten Momente entstehen in den Pausen zwischen den Sätzen.",
+    "Der Handlung konnte ich manchmal nur schwer folgen. Einige Bilder werde ich aber so schnell nicht vergessen.",
+    "Der Schnitt gibt selbst den ruhigen Szenen viel Energie.",
+    "Selten habe ich ein so zurückhaltendes und zugleich überzeugendes Spiel gesehen.",
+    "Viele kleine Hinweise aus der ersten Hälfte ergeben erst später einen Sinn.",
+    "Etwas vorhersehbar, aber für dieses Ensemble hat sich der Kinobesuch gelohnt.",
+    "Hoffentlich arbeitet {director} bald wieder mit dieser Besetzung."
+  ],
+  "Cities": [
+    "Berlin",
+    "Bremen",
+    "Leipzig",
+    "Kiel",
+    "Freiburg",
+    "Hamburg",
+    "München",
+    "Stuttgart",
+    "Frankfurt",
+    "Lübeck",
+    "Dresden",
+    "Augsburg",
+    "Köln",
+    "Heidelberg",
+    "Essen",
+    "Mainz",
+    "Rostock",
+    "Bonn",
+    "Potsdam",
+    "Flensburg",
+    "Regensburg",
+    "Hannover",
+    "Dortmund",
+    "Düsseldorf",
+    "Bamberg",
+    "Weimar",
+    "Wismar",
+    "Erfurt"
+  ],
+  "Names": [
+    "Hanna",
+    "Paul",
+    "Lotte",
+    "Jonas",
+    "Moritz",
+    "Klara",
+    "Anton",
+    "Marlene",
+    "Felix",
+    "Frida",
+    "Jakob",
+    "Emma",
+    "Theo",
+    "Toni",
+    "Luise",
+    "Bruno",
+    "Lea",
+    "Mia",
+    "Max",
+    "Finn",
+    "Lena",
+    "Elif",
+    "Cem",
+    "Ruth",
+    "Willi",
+    "Lilly",
+    "Fritz",
+    "Alma"
+  ],
+  "Stories": [
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Die letzte Abfahrt",
+        "Ein anderes Leben",
+        "Abschied von {1}",
+        "Ein neuer Anfang"
+      ],
+      "Description": "Eine Musikerin packt ihre Sachen und verlässt nach einer unerwarteten Nachricht die Stadt, um neu anzufangen.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Eine Nachricht verändert alles."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "city-dusk",
+          "Caption": "Heute Abend bricht sie auf."
+        },
+        {
+          "Tag": "platform"
+        },
+        {
+          "Tag": "traveler"
+        },
+        {
+          "Tag": "departure",
+          "Caption": "Ein neues Leben wartet."
+        }
+      ],
+      "MusicStyle": "intimate"
+    },
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Premierenabend",
+        "Die letzte Probe",
+        "Im Rampenlicht",
+        "Noch eine Chance"
+      ],
+      "Description": "Eine Tänzerin kehrt nach einem schwierigen Jahr auf die Bühne zurück und will zeigen, dass sie dorthin gehört.",
+      "Shots": [
+        {
+          "Tag": "city-dusk",
+          "Caption": "Monate der Arbeit."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "dance-prep",
+          "Caption": "Ein Auftritt."
+        },
+        {
+          "Tag": "dance-performance"
+        },
+        {
+          "Tag": "dance-performance"
+        },
+        {
+          "Tag": "dance-finale",
+          "Caption": "Jetzt zählt es."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Zurück nach Hause",
+        "Der lange Heimweg",
+        "Ein Ort zum Zurückkehren",
+        "Das Wiedersehen"
+      ],
+      "Description": "Ein alter Freund kehrt nach Jahren zurück und weiß nicht, ob am Tisch noch ein Platz für ihn frei ist.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Jahre sind vergangen."
+        },
+        {
+          "Tag": "train-motion"
+        },
+        {
+          "Tag": "traveler",
+          "Caption": "Die Reise nach Hause."
+        },
+        {
+          "Tag": "city-walk"
+        },
+        {
+          "Tag": "kitchen-people"
+        },
+        {
+          "Tag": "kitchen-toast",
+          "Caption": "Für dich ist noch Platz."
+        }
+      ],
+      "MusicStyle": "drama"
+    },
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Vor dem Vorhang",
+        "Ein Lied für {0}",
+        "Ein letzter Auftritt",
+        "Der Weg zur Bühne"
+      ],
+      "Description": "Eine Musikerin reist in eine neue Stadt, um sich einer Band für ihren nächsten Auftritt anzuschließen.",
+      "Shots": [
+        {
+          "Tag": "traveler",
+          "Caption": "Sie nahm den letzten Zug."
+        },
+        {
+          "Tag": "train-motion"
+        },
+        {
+          "Tag": "city-dusk",
+          "Caption": "Die Bühne wartet."
+        },
+        {
+          "Tag": "band-prep"
+        },
+        {
+          "Tag": "band-performance"
+        },
+        {
+          "Tag": "band-finale",
+          "Caption": "Heute beginnt alles."
+        }
+      ],
+      "MusicStyle": "intimate"
+    },
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Die Entfernung zwischen uns",
+        "Ein Tag zum Erinnern",
+        "Der erste Schritt",
+        "Nach dem Sturm"
+      ],
+      "Description": "Eine einsame Reise durch die Berge gibt einem Reisenden Zeit, darüber nachzudenken, was wirklich zählt.",
+      "Shots": [
+        {
+          "Tag": "road-start",
+          "Caption": "Weg vom Lärm."
+        },
+        {
+          "Tag": "forest-wide"
+        },
+        {
+          "Tag": "camp-friends",
+          "Caption": "Ein schwerer Aufstieg."
+        },
+        {
+          "Tag": "hiker"
+        },
+        {
+          "Tag": "mountain-wide"
+        },
+        {
+          "Tag": "mountain-top",
+          "Caption": "Ein neuer Blick."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Thriller",
+      "Titles": [
+        "Falsche Abzweigung",
+        "Die letzte Ausfahrt",
+        "Eine Nacht in {1}",
+        "Kein Weg zurück"
+      ],
+      "Description": "Eine gewöhnliche Autofahrt wird gefährlich, als eine Nachricht den Fahrer in einen unbekannten Stadtteil führt.",
+      "Shots": [
+        {
+          "Tag": "city-night",
+          "Caption": "Die Nachricht kam nach Mitternacht."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "driver",
+          "Caption": "Er kann nicht umkehren."
+        },
+        {
+          "Tag": "car-weather"
+        },
+        {
+          "Tag": "night-road"
+        },
+        {
+          "Tag": "car-stop",
+          "Caption": "Wer wartet dort?"
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Thriller",
+      "Titles": [
+        "Unter der Stadt",
+        "Die Mitternachtsverbindung",
+        "Gleis {2}",
+        "Der letzte Zug"
+      ],
+      "Description": "Ein Pendler folgt einer rätselhaften Warnung durch das Bahnnetz der Stadt, um einen Verschwundenen zu finden.",
+      "Shots": [
+        {
+          "Tag": "city-night",
+          "Caption": "Jemand ist verschwunden."
+        },
+        {
+          "Tag": "platform"
+        },
+        {
+          "Tag": "phone",
+          "Caption": "Folge der letzten Verbindung."
+        },
+        {
+          "Tag": "train-motion"
+        },
+        {
+          "Tag": "car-exterior"
+        },
+        {
+          "Tag": "case-search",
+          "Caption": "Die Suche beginnt erst."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Thriller",
+      "Titles": [
+        "Die leere Adresse",
+        "Niemand antwortet",
+        "Im Dunkeln verborgen",
+        "Nachtwache"
+      ],
+      "Description": "Ein Ermittler fährt nach einem anonymen Hinweis zu einer verlassenen Adresse.",
+      "Shots": [
+        {
+          "Tag": "case-office",
+          "Caption": "Ein anonymer Hinweis."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "night-road",
+          "Caption": "Eine verlassene Adresse."
+        },
+        {
+          "Tag": "car-stop"
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Jemand war hier."
+        }
+      ],
+      "MusicStyle": "horror"
+    },
+    {
+      "Genre": "Thriller",
+      "Titles": [
+        "Außer Kontakt",
+        "Das verlorene Signal",
+        "Die stille Station",
+        "Notfall im Orbit"
+      ],
+      "Description": "Eine Besatzung verliert den Kontakt zu einer Raumstation und hat nur kurze Zeit herauszufinden, was passiert ist.",
+      "Shots": [
+        {
+          "Tag": "space-establish",
+          "Caption": "Der Kontakt ist verloren."
+        },
+        {
+          "Tag": "space-control"
+        },
+        {
+          "Tag": "space-inspection",
+          "Caption": "Die Zeit läuft ab."
+        },
+        {
+          "Tag": "space-suit"
+        },
+        {
+          "Tag": "space-transit"
+        },
+        {
+          "Tag": "space-end",
+          "Caption": "Betretet die Station."
+        }
+      ],
+      "MusicStyle": "orbit"
+    },
+    {
+      "Genre": "Komödie",
+      "Titles": [
+        "Abendessen mit Freunden",
+        "Der Überraschungstisch",
+        "Nur ein Abend",
+        "Nichts läuft nach Plan"
+      ],
+      "Description": "Eine Gruppe Freunde bereitet ein Überraschungsessen vor und merkt, dass ein Geheimnis schwerer zu bewahren ist als zu kochen.",
+      "Shots": [
+        {
+          "Tag": "phone",
+          "Caption": "Eine einfache Überraschung."
+        },
+        {
+          "Tag": "city-dusk"
+        },
+        {
+          "Tag": "kitchen-prep",
+          "Caption": "Alle haben einen anderen Plan."
+        },
+        {
+          "Tag": "kitchen-people"
+        },
+        {
+          "Tag": "kitchen-prep"
+        },
+        {
+          "Tag": "kitchen-toast",
+          "Caption": "Das Essen ist endlich fertig."
+        }
+      ],
+      "MusicStyle": "comedy"
+    },
+    {
+      "Genre": "Komödie",
+      "Titles": [
+        "Raus fürs Wochenende",
+        "Nicht im Büro",
+        "Frische Luft",
+        "Die große Auszeit"
+      ],
+      "Description": "Freunde entkommen der Stadt für einen Campingausflug, doch jeder versteht etwas anderes unter Entspannung.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Keine Arbeit. Keine Sorgen."
+        },
+        {
+          "Tag": "road-start"
+        },
+        {
+          "Tag": "forest-wide",
+          "Caption": "Der leichte Teil ist vorbei."
+        },
+        {
+          "Tag": "camp-wide"
+        },
+        {
+          "Tag": "camp-friends"
+        },
+        {
+          "Tag": "camp-fire",
+          "Caption": "Wenigstens gibt es ein Lagerfeuer."
+        }
+      ],
+      "MusicStyle": "journey"
+    },
+    {
+      "Genre": "Komödie",
+      "Titles": [
+        "Unerwartete Gäste",
+        "Noch ein Platz",
+        "Ein volles Haus",
+        "Der Sonntagsplan"
+      ],
+      "Description": "Ein ruhiges Essen wird zum lebhaften Treffen, als Freunde mehr Gäste einladen als erwartet.",
+      "Shots": [
+        {
+          "Tag": "city-walk",
+          "Caption": "Nur ein paar Leute."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "kitchen-prep",
+          "Caption": "Die Gästeliste wächst."
+        },
+        {
+          "Tag": "kitchen-people"
+        },
+        {
+          "Tag": "kitchen-toast"
+        },
+        {
+          "Tag": "kitchen-people",
+          "Caption": "Hol noch einen Stuhl."
+        }
+      ],
+      "MusicStyle": "comedy"
+    },
+    {
+      "Genre": "Komödie",
+      "Titles": [
+        "Umweg auf Reisen",
+        "Verlaufen, aber zusammen",
+        "Noch viele Kilometer",
+        "Eine andere Route"
+      ],
+      "Description": "Eine Urlaubsreise nimmt einen unerwarteten Umweg, und die Freunde müssen einen neuen Wochenendplan improvisieren.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Der Plan war einfach."
+        },
+        {
+          "Tag": "road-start"
+        },
+        {
+          "Tag": "road-crossing",
+          "Caption": "Die Straße hatte andere Ideen."
+        },
+        {
+          "Tag": "road-desert"
+        },
+        {
+          "Tag": "camp-friends"
+        },
+        {
+          "Tag": "road-finish",
+          "Caption": "Macht das Beste daraus."
+        }
+      ],
+      "MusicStyle": "journey"
+    },
+    {
+      "Genre": "Mysteryfilm",
+      "Titles": [
+        "Das fehlende Stück",
+        "Der stille Zeuge",
+        "Eine verborgene Spur",
+        "Ein unvollendeter Fall"
+      ],
+      "Description": "Ein Ermittler entdeckt einen Hinweis, der zu einem anderen Ort führt als in der ursprünglichen Akte.",
+      "Shots": [
+        {
+          "Tag": "case-office",
+          "Caption": "Die alte Akte war falsch."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "case-stakeout",
+          "Caption": "Folge der neuen Spur."
+        },
+        {
+          "Tag": "car-exterior"
+        },
+        {
+          "Tag": "case-search"
+        },
+        {
+          "Tag": "case-result",
+          "Caption": "Die Geschichte geht weiter."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Mysteryfilm",
+      "Titles": [
+        "Das vergessene Gebäude",
+        "Ein Ort, den niemand kennt",
+        "Hinter der Tür",
+        "Die alten Räume"
+      ],
+      "Description": "Ein Entdecker folgt einem Gerücht zu einem verlassenen Gebäude und findet Spuren einer kürzlichen Anwesenheit.",
+      "Shots": [
+        {
+          "Tag": "forest-wide",
+          "Caption": "Ein leerer Ort."
+        },
+        {
+          "Tag": "ruin-outside"
+        },
+        {
+          "Tag": "ruin-inside",
+          "Caption": "Jemand hinterließ eine Spur."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "ruin-search"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Die Antwort liegt drinnen."
+        }
+      ],
+      "MusicStyle": "horror"
+    },
+    {
+      "Genre": "Mysteryfilm",
+      "Titles": [
+        "Die rote Gestalt",
+        "Eine Spur im Schnee",
+        "Wo der Pfad endet",
+        "Das Wintergeheimnis"
+      ],
+      "Description": "Eine seltsame Gestalt erscheint im Winterwald und führt einen Reisenden zu einem jahrelang verborgenen Geheimnis.",
+      "Shots": [
+        {
+          "Tag": "winter-open",
+          "Caption": "Spuren im Schnee."
+        },
+        {
+          "Tag": "forest-wide"
+        },
+        {
+          "Tag": "winter-person",
+          "Caption": "Folge der roten Gestalt."
+        },
+        {
+          "Tag": "winter-motion"
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-meet",
+          "Caption": "Wer wartet dort?"
+        }
+      ],
+      "MusicStyle": "fantasy"
+    },
+    {
+      "Genre": "Mysteryfilm",
+      "Titles": [
+        "Der verpasste Anruf",
+        "Eine unbekannte Nummer",
+        "Eine Nacht ohne Antworten",
+        "Die letzte Nachricht"
+      ],
+      "Description": "Ein Privatdetektiv versucht den Absender einer seltsamen Nachricht zu finden, bevor die Spur verschwindet.",
+      "Shots": [
+        {
+          "Tag": "phone",
+          "Caption": "Kein Name. Keine Adresse."
+        },
+        {
+          "Tag": "city-night"
+        },
+        {
+          "Tag": "case-office",
+          "Caption": "Die Nachricht enthält eine Spur."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "case-stakeout"
+        },
+        {
+          "Tag": "case-search",
+          "Caption": "Die Spur führt in die Nacht."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Abenteuerfilm",
+      "Titles": [
+        "Über den Wolken",
+        "Jenseits des Gipfels",
+        "Der Höhenweg",
+        "Erstes Licht"
+      ],
+      "Description": "Ein Wanderer verlässt vor Sonnenaufgang das Lager, um einen fernen Gipfel zu erreichen, bevor das Wetter umschlägt.",
+      "Shots": [
+        {
+          "Tag": "camp-wide",
+          "Caption": "Vor Sonnenaufgang."
+        },
+        {
+          "Tag": "forest-wide"
+        },
+        {
+          "Tag": "hiker",
+          "Caption": "Das Wetter ändert sich."
+        },
+        {
+          "Tag": "mountain-wide"
+        },
+        {
+          "Tag": "hiker"
+        },
+        {
+          "Tag": "mountain-top",
+          "Caption": "Jenseits der Wolken."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Abenteuerfilm",
+      "Titles": [
+        "Die offene Straße",
+        "Jenseits der Wüste",
+        "Unter weitem Himmel",
+        "Weit weg von zu Hause"
+      ],
+      "Description": "Ein Reisender durchquert unbekannte Wüstenstraßen auf der Suche nach einem ruhigen Ort fern vom Alltag.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Lass die Stadt hinter dir."
+        },
+        {
+          "Tag": "road-start"
+        },
+        {
+          "Tag": "road-crossing",
+          "Caption": "Die Straße führt weiter."
+        },
+        {
+          "Tag": "road-desert"
+        },
+        {
+          "Tag": "road-crossing"
+        },
+        {
+          "Tag": "road-finish",
+          "Caption": "Endlich ein Ort zum Ausruhen."
+        }
+      ],
+      "MusicStyle": "journey"
+    },
+    {
+      "Genre": "Abenteuerfilm",
+      "Titles": [
+        "Am Rand der Welt",
+        "Die senkrechte Route",
+        "Der Aufstieg",
+        "Jenseits der Klippe"
+      ],
+      "Description": "Ein Kletterer bereitet sich auf einen anspruchsvollen Aufstieg vor und ist entschlossen, den Gipfel zu erreichen.",
+      "Shots": [
+        {
+          "Tag": "mountain-wide",
+          "Caption": "Prüfe die Ausrüstung."
+        },
+        {
+          "Tag": "climb-prep"
+        },
+        {
+          "Tag": "climb-action",
+          "Caption": "Ein schwieriger Abschnitt bleibt."
+        },
+        {
+          "Tag": "hiker"
+        },
+        {
+          "Tag": "climb-action"
+        },
+        {
+          "Tag": "climb-end",
+          "Caption": "Der Gipfel ist nah."
+        }
+      ],
+      "MusicStyle": "action"
+    },
+    {
+      "Genre": "Abenteuerfilm",
+      "Titles": [
+        "Wo das Meer beginnt",
+        "Warten auf die Flut",
+        "Eine ferne Küste",
+        "Richtung Meer"
+      ],
+      "Description": "Zwei Reisende fahren an die Küste und warten auf die richtigen Bedingungen, um mit ihren Surfbrettern ins Wasser zu gehen.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Die Küste ruft."
+        },
+        {
+          "Tag": "road-start"
+        },
+        {
+          "Tag": "coast-water",
+          "Caption": "Warte auf die richtige Flut."
+        },
+        {
+          "Tag": "surf-board"
+        },
+        {
+          "Tag": "surf-board"
+        },
+        {
+          "Tag": "road-finish",
+          "Caption": "Morgen gibt es eine neue Chance."
+        }
+      ],
+      "MusicStyle": "journey"
+    },
+    {
+      "Genre": "Abenteuerfilm",
+      "Titles": [
+        "Der Waldpfad",
+        "Über den Berg",
+        "Ein Wochenende fernab",
+        "In den Nebel"
+      ],
+      "Description": "Freunde brechen in die Berge auf und entdecken, dass der Pfad viel weiter führt als erwartet.",
+      "Shots": [
+        {
+          "Tag": "road-start",
+          "Caption": "Ein Wochenendabenteuer."
+        },
+        {
+          "Tag": "forest-wide"
+        },
+        {
+          "Tag": "camp-friends",
+          "Caption": "Der Weg führt höher."
+        },
+        {
+          "Tag": "forest-route"
+        },
+        {
+          "Tag": "hiker"
+        },
+        {
+          "Tag": "mountain-top",
+          "Caption": "Die Aussicht war es wert."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Liebesfilm",
+      "Titles": [
+        "Irgendwo mit dir",
+        "Ein Ort für uns",
+        "Vor Sonnenuntergang",
+        "Ein wenig mehr Zeit"
+      ],
+      "Description": "Zwei Menschen verbringen einen letzten Abend zusammen, bevor eine lange Reise sie trennt.",
+      "Shots": [
+        {
+          "Tag": "city-dusk",
+          "Caption": "Ein letzter Abend."
+        },
+        {
+          "Tag": "romance-meet"
+        },
+        {
+          "Tag": "romance-close",
+          "Caption": "Sie müssen Abschied nehmen."
+        },
+        {
+          "Tag": "travel-detail"
+        },
+        {
+          "Tag": "romance-view"
+        },
+        {
+          "Tag": "departure",
+          "Caption": "Manche Momente bleiben."
+        }
+      ],
+      "MusicStyle": "intimate"
+    },
+    {
+      "Genre": "Liebesfilm",
+      "Titles": [
+        "Zurück zu dir",
+        "Liebe auf Entfernung",
+        "Triff mich in {1}",
+        "Ein neues Kapitel"
+      ],
+      "Description": "Nach Monaten der Trennung nimmt eine Reisende den Zug, um den Menschen wiederzusehen, den sie vermisst.",
+      "Shots": [
+        {
+          "Tag": "packing",
+          "Caption": "Monate der Trennung."
+        },
+        {
+          "Tag": "platform"
+        },
+        {
+          "Tag": "train-motion",
+          "Caption": "Die Reise ist fast vorbei."
+        },
+        {
+          "Tag": "city-walk"
+        },
+        {
+          "Tag": "romance-meet"
+        },
+        {
+          "Tag": "romance-close",
+          "Caption": "Endlich zusammen."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Liebesfilm",
+      "Titles": [
+        "Ein Abend zu zweit",
+        "Zwischen uns",
+        "Die Stadt und du",
+        "Als wir hier waren"
+      ],
+      "Description": "Ein einfacher Spaziergang durch die Stadt hilft einem Paar, nach einer schwierigen Zeit wieder zueinanderzufinden.",
+      "Shots": [
+        {
+          "Tag": "city-dusk",
+          "Caption": "Erinnerst du dich an diesen Ort?"
+        },
+        {
+          "Tag": "romance-meet"
+        },
+        {
+          "Tag": "city-quiet",
+          "Caption": "Sie haben noch eine Wahl."
+        },
+        {
+          "Tag": "romance-close"
+        },
+        {
+          "Tag": "romance-view"
+        },
+        {
+          "Tag": "romance-close",
+          "Caption": "Beginnt neu, zusammen."
+        }
+      ],
+      "MusicStyle": "intimate"
+    },
+    {
+      "Genre": "Liebesfilm",
+      "Titles": [
+        "Eine Nachricht von dir",
+        "Noch ein Anruf",
+        "Der letzte Abschied",
+        "Bleib noch ein bisschen"
+      ],
+      "Description": "Ein unerwarteter Anruf bringt ein Paar dazu, seine Zukunftspläne zu überdenken.",
+      "Shots": [
+        {
+          "Tag": "phone",
+          "Caption": "Ein Anruf verändert den Abend."
+        },
+        {
+          "Tag": "city-dusk"
+        },
+        {
+          "Tag": "romance-meet",
+          "Caption": "Was, wenn sie blieben?"
+        },
+        {
+          "Tag": "romance-view"
+        },
+        {
+          "Tag": "romance-close"
+        },
+        {
+          "Tag": "city-quiet",
+          "Caption": "Eine neue Chance."
+        }
+      ],
+      "MusicStyle": "drama"
+    },
+    {
+      "Genre": "Science-Fiction",
+      "Titles": [
+        "Fern von zu Hause",
+        "Stille Umlaufbahn",
+        "Das letzte Signal",
+        "Mission {2}"
+      ],
+      "Description": "Eine Astronautin empfängt bei der Annäherung an eine entfernte Raumstation ein unerwartetes Signal.",
+      "Shots": [
+        {
+          "Tag": "space-establish",
+          "Caption": "Ein Signal aus dem Unbekannten."
+        },
+        {
+          "Tag": "space-control"
+        },
+        {
+          "Tag": "space-inspection",
+          "Caption": "Auf das Andocken vorbereiten."
+        },
+        {
+          "Tag": "space-suit"
+        },
+        {
+          "Tag": "space-transit"
+        },
+        {
+          "Tag": "space-end",
+          "Caption": "Jenseits des Horizonts."
+        }
+      ],
+      "MusicStyle": "orbit"
+    },
+    {
+      "Genre": "Science-Fiction",
+      "Titles": [
+        "Die Rückseite",
+        "Außer Reichweite",
+        "Das leere Schiff",
+        "Station {2}"
+      ],
+      "Description": "Eine Missionsspezialistin betritt ein scheinbar verlassenes Raumschiff, um wichtige Daten zu bergen.",
+      "Shots": [
+        {
+          "Tag": "space-establish",
+          "Caption": "Die Station schweigt."
+        },
+        {
+          "Tag": "space-transit"
+        },
+        {
+          "Tag": "space-control",
+          "Caption": "Die Daten sind noch hier."
+        },
+        {
+          "Tag": "space-inspection"
+        },
+        {
+          "Tag": "space-suit"
+        },
+        {
+          "Tag": "space-end",
+          "Caption": "Finde den Rückweg."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Science-Fiction",
+      "Titles": [
+        "Erster Kontakt",
+        "Die Erde dahinter",
+        "Die äußere Grenze",
+        "Neuer Horizont"
+      ],
+      "Description": "Ein Raumschiff erreicht nach Jahren der Reise eine unbekannte Welt, und die Besatzung bereitet die ersten Schritte vor.",
+      "Shots": [
+        {
+          "Tag": "space-establish",
+          "Caption": "Jahre der Reise."
+        },
+        {
+          "Tag": "space-control"
+        },
+        {
+          "Tag": "space-suit",
+          "Caption": "Eine Welt wie keine andere."
+        },
+        {
+          "Tag": "space-transit"
+        },
+        {
+          "Tag": "space-inspection"
+        },
+        {
+          "Tag": "space-end",
+          "Caption": "Der erste Schritt."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Science-Fiction",
+      "Titles": [
+        "Heimorbit",
+        "Das Rückkehrsignal",
+        "Eine weitere Umlaufbahn",
+        "Der blaue Planet"
+      ],
+      "Description": "Ein einsames Besatzungsmitglied versucht den Kontakt zur Erde zu halten, während das Schiff die Rückreise beginnt.",
+      "Shots": [
+        {
+          "Tag": "space-transit",
+          "Caption": "Zuhause ist noch weit entfernt."
+        },
+        {
+          "Tag": "space-control"
+        },
+        {
+          "Tag": "space-establish",
+          "Caption": "Die Verbindung kehrt zurück."
+        },
+        {
+          "Tag": "space-suit"
+        },
+        {
+          "Tag": "space-transit"
+        },
+        {
+          "Tag": "space-end",
+          "Caption": "Die Erde wartet."
+        }
+      ],
+      "MusicStyle": "orbit"
+    },
+    {
+      "Genre": "Krimi",
+      "Titles": [
+        "Die verschwundene Akte",
+        "Ein offener Fall",
+        "Die Beweise",
+        "Hinter der Wahrheit"
+      ],
+      "Description": "Ein Ermittler nimmt einen Fall wieder auf, nachdem ein Zeuge einen bisher übersehenen Hinweis liefert.",
+      "Shots": [
+        {
+          "Tag": "case-office",
+          "Caption": "Der Fall war abgeschlossen."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "case-question",
+          "Caption": "Ein Zeuge spricht."
+        },
+        {
+          "Tag": "night-road"
+        },
+        {
+          "Tag": "case-search"
+        },
+        {
+          "Tag": "case-result",
+          "Caption": "Die Wahrheit ist anders."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Krimi",
+      "Titles": [
+        "Die Observation",
+        "Ein stilles Treffen",
+        "Im Schatten",
+        "Der Informant"
+      ],
+      "Description": "Ein verdeckter Ermittler wartet auf einen Informanten, dessen Hinweis zwei ungelöste Fälle verbinden könnte.",
+      "Shots": [
+        {
+          "Tag": "city-night",
+          "Caption": "Bleib unauffällig."
+        },
+        {
+          "Tag": "case-stakeout"
+        },
+        {
+          "Tag": "case-office",
+          "Caption": "Zwei Fälle hängen zusammen."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "case-stakeout"
+        },
+        {
+          "Tag": "case-result",
+          "Caption": "Der Beweis ist greifbar."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Krimi",
+      "Titles": [
+        "Die Nachtermittlung",
+        "Ein Fall in {1}",
+        "Die verborgene Adresse",
+        "Beweise bei Nacht"
+      ],
+      "Description": "Ein Ermittler folgt einer Spur durch die Stadt zu einem verlassenen Gebäude, in dem der nächste Hinweis liegen könnte.",
+      "Shots": [
+        {
+          "Tag": "case-office",
+          "Caption": "Eine Spur in der Stadt."
+        },
+        {
+          "Tag": "case-clue"
+        },
+        {
+          "Tag": "night-road",
+          "Caption": "Eine verlassene Adresse."
+        },
+        {
+          "Tag": "car-exterior"
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "case-search",
+          "Caption": "Die Suche geht weiter."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Krimi",
+      "Titles": [
+        "Der Zeuge",
+        "Offene Fragen",
+        "Unter Ermittlungen",
+        "Das fehlende Detail"
+      ],
+      "Description": "Zwei Ermittler müssen entscheiden, welcher von zwei widersprüchlichen Aussagen sie vertrauen können.",
+      "Shots": [
+        {
+          "Tag": "case-office",
+          "Caption": "Zwei verschiedene Geschichten."
+        },
+        {
+          "Tag": "case-question"
+        },
+        {
+          "Tag": "case-clue",
+          "Caption": "Die Beweise zählen."
+        },
+        {
+          "Tag": "case-office"
+        },
+        {
+          "Tag": "case-stakeout"
+        },
+        {
+          "Tag": "case-result",
+          "Caption": "Eine Aussage muss falsch sein."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Fantasy",
+      "Titles": [
+        "Das verborgene Reich",
+        "Jenseits der Bäume",
+        "Das Wintertor",
+        "Eine Welt dazwischen"
+      ],
+      "Description": "Eine geheimnisvolle Frau betritt einen Winterwald, in dem eine alte Hüterin auf sie wartet.",
+      "Shots": [
+        {
+          "Tag": "winter-open",
+          "Caption": "Der Wald ruft."
+        },
+        {
+          "Tag": "winter-person"
+        },
+        {
+          "Tag": "winter-open",
+          "Caption": "Eine verborgene Welt wartet."
+        },
+        {
+          "Tag": "winter-motion"
+        },
+        {
+          "Tag": "winter-person"
+        },
+        {
+          "Tag": "winter-meet",
+          "Caption": "Triff die Hüterin."
+        }
+      ],
+      "MusicStyle": "fantasy"
+    },
+    {
+      "Genre": "Fantasy",
+      "Titles": [
+        "Das Herz des Waldes",
+        "Ein vergessenes Königreich",
+        "Die letzte Hüterin",
+        "Die alte Magie"
+      ],
+      "Description": "Eine Hüterin durchquert nebliges Waldland, bevor die Wintermagie für immer verschwindet.",
+      "Shots": [
+        {
+          "Tag": "winter-open",
+          "Caption": "Die Magie schwindet."
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-person",
+          "Caption": "Der Weg führt tiefer."
+        },
+        {
+          "Tag": "winter-motion"
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-meet",
+          "Caption": "Eine letzte Chance."
+        }
+      ],
+      "MusicStyle": "fantasy"
+    },
+    {
+      "Genre": "Fantasy",
+      "Titles": [
+        "Der verwunschene Pfad",
+        "Das andere Licht",
+        "Ein Wintermärchen",
+        "Im Schnee gefangen"
+      ],
+      "Description": "Eine junge Reisende entdeckt in der gefrorenen Landschaft einen Pfad in eine andere Welt.",
+      "Shots": [
+        {
+          "Tag": "winter-open",
+          "Caption": "Jenseits der vertrauten Welt."
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-person",
+          "Caption": "Eine Gestalt im Schnee."
+        },
+        {
+          "Tag": "winter-motion"
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-meet",
+          "Caption": "Das Tor ist offen."
+        }
+      ],
+      "MusicStyle": "hopeful"
+    },
+    {
+      "Genre": "Fantasy",
+      "Titles": [
+        "Der rote Geist",
+        "Wo der Winter schläft",
+        "Das alte Versprechen",
+        "Ein Geheimnis im Nebel"
+      ],
+      "Description": "Ein rot gekleideter Geist erscheint, um das vergessene Versprechen zu offenbaren, das einen abgelegenen Wald schützt.",
+      "Shots": [
+        {
+          "Tag": "winter-open",
+          "Caption": "Ein altes Versprechen."
+        },
+        {
+          "Tag": "winter-open"
+        },
+        {
+          "Tag": "winter-person",
+          "Caption": "Der Wald erinnert sich."
+        },
+        {
+          "Tag": "winter-motion"
+        },
+        {
+          "Tag": "winter-meet"
+        },
+        {
+          "Tag": "winter-person",
+          "Caption": "Das Geheimnis wird enthüllt."
+        }
+      ],
+      "MusicStyle": "fantasy"
+    },
+    {
+      "Genre": "Horrorfilm",
+      "Titles": [
+        "Das leere Gebäude",
+        "Was drinnen wartet",
+        "Das letzte Licht",
+        "Niemand hier"
+      ],
+      "Description": "Ein Entdecker betritt ein verlassenes Gebäude und merkt, dass die Stille weniger beruhigend ist als gedacht.",
+      "Shots": [
+        {
+          "Tag": "ruin-outside",
+          "Caption": "Es sollte leer sein."
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "ruin-search",
+          "Caption": "Etwas hat sich bewegt."
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "ruin-search"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Finde den Ausgang."
+        }
+      ],
+      "MusicStyle": "horror"
+    },
+    {
+      "Genre": "Horrorfilm",
+      "Titles": [
+        "Wenn das Licht erlischt",
+        "Die dunkle Straße",
+        "Die letzte Adresse",
+        "Keine Rückkehr"
+      ],
+      "Description": "Ein Fahrer nimmt in einer regnerischen Nacht eine falsche Abzweigung und erreicht einen seit Langem verlassenen Ort.",
+      "Shots": [
+        {
+          "Tag": "night-road",
+          "Caption": "Die falsche Abzweigung."
+        },
+        {
+          "Tag": "driver"
+        },
+        {
+          "Tag": "car-weather",
+          "Caption": "Hier endet die Straße."
+        },
+        {
+          "Tag": "car-stop"
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Geh nicht hinein."
+        }
+      ],
+      "MusicStyle": "horror"
+    },
+    {
+      "Genre": "Horrorfilm",
+      "Titles": [
+        "Der Wald bei Nacht",
+        "Durch den Nebel",
+        "Der vergessene Pfad",
+        "Kein Weg nach Hause"
+      ],
+      "Description": "Ein Reisender folgt einer nebelverhangenen Straße und findet eine verlassene Ruine, in der unerklärliche Lichter erscheinen.",
+      "Shots": [
+        {
+          "Tag": "forest-wide",
+          "Caption": "Der Pfad verschwindet."
+        },
+        {
+          "Tag": "forest-route"
+        },
+        {
+          "Tag": "ruin-outside",
+          "Caption": "Ein Licht in der Ferne."
+        },
+        {
+          "Tag": "ruin-inside"
+        },
+        {
+          "Tag": "ruin-search"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Es ist nicht der Heimweg."
+        }
+      ],
+      "MusicStyle": "horror"
+    },
+    {
+      "Genre": "Horrorfilm",
+      "Titles": [
+        "Der Anruf um Mitternacht",
+        "Eine Nachricht im Dunkeln",
+        "Der stille Raum",
+        "Ein unbekannter Anrufer"
+      ],
+      "Description": "Eine verstörende Nachricht führt einen Fremden an einen verlassenen Ort, an dem die Wahrheit im Dunkeln wartet.",
+      "Shots": [
+        {
+          "Tag": "phone",
+          "Caption": "Nimm den Anruf nicht an."
+        },
+        {
+          "Tag": "city-night"
+        },
+        {
+          "Tag": "car-exterior",
+          "Caption": "Jemand weiß, wo du bist."
+        },
+        {
+          "Tag": "ruin-outside"
+        },
+        {
+          "Tag": "ruin-search"
+        },
+        {
+          "Tag": "ruin-end",
+          "Caption": "Der Raum ist nicht leer."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Western",
+      "Titles": [
+        "Der lange Ritt",
+        "Vor Sonnenuntergang",
+        "Durch den Staub",
+        "Weites Land"
+      ],
+      "Description": "Ein Reiter durchquert trockene Ebenen, um eine Herde vor Sonnenuntergang nach Hause zu bringen.",
+      "Shots": [
+        {
+          "Tag": "horse-herd",
+          "Caption": "Die Herde hat sich verstreut."
+        },
+        {
+          "Tag": "horse-detail"
+        },
+        {
+          "Tag": "western-rider",
+          "Caption": "Es bleibt wenig Tageslicht."
+        },
+        {
+          "Tag": "horse-herd"
+        },
+        {
+          "Tag": "western-rider"
+        },
+        {
+          "Tag": "western-end",
+          "Caption": "Bring sie nach Hause."
+        }
+      ],
+      "MusicStyle": "western"
+    },
+    {
+      "Genre": "Western",
+      "Titles": [
+        "Der letzte Reiter",
+        "Staub und Himmel",
+        "Die fernen Hügel",
+        "Das Versprechen des Reiters"
+      ],
+      "Description": "Ein Rancher reitet in unbekanntes Land, um das Leben zu schützen, das er auf der Ebene aufgebaut hat.",
+      "Shots": [
+        {
+          "Tag": "desert-landscape",
+          "Caption": "Jenseits vertrauten Bodens."
+        },
+        {
+          "Tag": "western-rider"
+        },
+        {
+          "Tag": "horse-detail",
+          "Caption": "Die Herde ist in Sicht."
+        },
+        {
+          "Tag": "horse-herd"
+        },
+        {
+          "Tag": "western-rider"
+        },
+        {
+          "Tag": "western-end",
+          "Caption": "Reite weiter."
+        }
+      ],
+      "MusicStyle": "western"
+    },
+    {
+      "Genre": "Western",
+      "Titles": [
+        "Die goldenen Ebenen",
+        "Der staubige Pfad",
+        "Jenseits der Grenze",
+        "Wo die Straße endet"
+      ],
+      "Description": "Zwei Reiter brechen durch die Wüste auf, um eine Herde vor Einbruch der Dunkelheit zu finden.",
+      "Shots": [
+        {
+          "Tag": "horse-herd",
+          "Caption": "Eine lange Suche."
+        },
+        {
+          "Tag": "desert-landscape"
+        },
+        {
+          "Tag": "western-rider",
+          "Caption": "Die Spuren führen nach Westen."
+        },
+        {
+          "Tag": "horse-detail"
+        },
+        {
+          "Tag": "western-rider"
+        },
+        {
+          "Tag": "western-end",
+          "Caption": "Bevor die Sonne untergeht."
+        }
+      ],
+      "MusicStyle": "western"
+    },
+    {
+      "Genre": "Western",
+      "Titles": [
+        "Die moderne Ranch",
+        "Zurück auf die Ebene",
+        "Der Weg nach Westen",
+        "Rückkehr zur Prärie"
+      ],
+      "Description": "Ein Reisender kehrt auf eine abgelegene Ranch zurück, um Pferde über die Ebene heimzubringen.",
+      "Shots": [
+        {
+          "Tag": "road-start",
+          "Caption": "Zurück auf der offenen Straße."
+        },
+        {
+          "Tag": "road-crossing"
+        },
+        {
+          "Tag": "horse-herd",
+          "Caption": "Die Pferde warten."
+        },
+        {
+          "Tag": "horse-detail"
+        },
+        {
+          "Tag": "western-rider"
+        },
+        {
+          "Tag": "western-end",
+          "Caption": "Vor Einbruch der Nacht zu Hause."
+        }
+      ],
+      "MusicStyle": "journey"
+    },
+    {
+      "Genre": "Actionfilm",
+      "Titles": [
+        "Die nächste Runde",
+        "In den Seilen",
+        "Das Comeback",
+        "Der letzte Gong"
+      ],
+      "Description": "Zwei Boxer bereiten sich auf einen entscheidenden Kampf vor und trainieren hart, bevor sie im Ring aufeinandertreffen.",
+      "Shots": [
+        {
+          "Tag": "city-dusk",
+          "Caption": "Jede Runde zählt."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "boxing-prep",
+          "Caption": "Die härteste Prüfung steht bevor."
+        },
+        {
+          "Tag": "boxing-action"
+        },
+        {
+          "Tag": "boxing-action"
+        },
+        {
+          "Tag": "boxing-finish",
+          "Caption": "Steh wieder auf."
+        }
+      ],
+      "MusicStyle": "action"
+    },
+    {
+      "Genre": "Actionfilm",
+      "Titles": [
+        "Nachtverfolgung",
+        "Die Verfolgung",
+        "Vollgas",
+        "Die letzte Kurve"
+      ],
+      "Description": "Ein Fahrer versucht einen Treffpunkt zu erreichen, bevor seine Verfolger ihn einholen.",
+      "Shots": [
+        {
+          "Tag": "city-night",
+          "Caption": "Ein Ziel ist unterwegs."
+        },
+        {
+          "Tag": "driver"
+        },
+        {
+          "Tag": "night-road",
+          "Caption": "Weiterfahren."
+        },
+        {
+          "Tag": "car-weather"
+        },
+        {
+          "Tag": "car-exterior"
+        },
+        {
+          "Tag": "car-stop",
+          "Caption": "Erreiche den Treffpunkt."
+        }
+      ],
+      "MusicStyle": "action"
+    },
+    {
+      "Genre": "Actionfilm",
+      "Titles": [
+        "Der letzte Kilometer",
+        "Lauf um morgen",
+        "Die Startlinie",
+        "Kein leichter Sieg"
+      ],
+      "Description": "Ein Sportler bereitet sich auf einen anspruchsvollen Lauf vor und lässt die Stadt am frühen Morgen hinter sich, um seine Ausdauer zu testen.",
+      "Shots": [
+        {
+          "Tag": "city-dusk",
+          "Caption": "An der Startlinie."
+        },
+        {
+          "Tag": "phone"
+        },
+        {
+          "Tag": "run-prep",
+          "Caption": "Verliere nicht den Rhythmus."
+        },
+        {
+          "Tag": "run-action"
+        },
+        {
+          "Tag": "run-end"
+        },
+        {
+          "Tag": "city-quiet",
+          "Caption": "Ein letzter Kilometer."
+        }
+      ],
+      "MusicStyle": "action"
+    },
+    {
+      "Genre": "Actionfilm",
+      "Titles": [
+        "Am Klippenrand",
+        "Jenseits der Grenze",
+        "Die Abfahrt",
+        "Die schwerste Route"
+      ],
+      "Description": "Ein Kletterer muss einen sicheren Weg einen steilen Berg hinunter finden, bevor das Wetter umschlägt.",
+      "Shots": [
+        {
+          "Tag": "mountain-wide",
+          "Caption": "Der Abstieg beginnt."
+        },
+        {
+          "Tag": "climb-prep"
+        },
+        {
+          "Tag": "climb-action",
+          "Caption": "Finde einen sicheren Weg."
+        },
+        {
+          "Tag": "forest-wide"
+        },
+        {
+          "Tag": "climb-action"
+        },
+        {
+          "Tag": "climb-end",
+          "Caption": "Geh weiter."
+        }
+      ],
+      "MusicStyle": "action"
+    },
+    {
+      "Genre": "Actionfilm",
+      "Titles": [
+        "Ein unerledigter Auftrag",
+        "Die Flucht",
+        "Der Treffpunkt",
+        "Hinter dem Steuer"
+      ],
+      "Description": "Ein Bote durchquert die Stadt mit Beweisen, die vor Sonnenaufgang einen Ermittler erreichen müssen.",
+      "Shots": [
+        {
+          "Tag": "case-clue",
+          "Caption": "Der Beweis darf nicht verloren gehen."
+        },
+        {
+          "Tag": "driver"
+        },
+        {
+          "Tag": "night-road",
+          "Caption": "Keine Zeit zum Anhalten."
+        },
+        {
+          "Tag": "car-weather"
+        },
+        {
+          "Tag": "case-stakeout"
+        },
+        {
+          "Tag": "case-result",
+          "Caption": "Überbringe den Beweis."
+        }
+      ],
+      "MusicStyle": "suspense"
+    },
+    {
+      "Genre": "Drama",
+      "Titles": [
+        "Seiten von zu Hause",
+        "Das mitgenommene Buch",
+        "Zwischen Abfahrten",
+        "Eine Geschichte zum Beenden"
+      ],
+      "Description": "Eine junge Schriftstellerin lässt ihr Zimmer und ihre vertraute Umgebung zurück, um eine neue Geschichte zu beginnen.",
+      "Shots": [
+        {
+          "Tag": "reading",
+          "Caption": "Die Geschichte ist noch nicht zu Ende."
+        },
+        {
+          "Tag": "packing"
+        },
+        {
+          "Tag": "platform",
+          "Caption": "Es ist Zeit aufzubrechen."
+        },
+        {
+          "Tag": "traveler"
+        },
+        {
+          "Tag": "train-motion"
+        },
+        {
+          "Tag": "departure",
+          "Caption": "Ein neues Kapitel beginnt."
+        }
+      ],
+      "MusicStyle": "intimate"
+    }
+  ],
+  "StyleByGenre": {
+    "Drama": "drama",
+    "Thriller": "suspense",
+    "Komödie": "comedy",
+    "Mysteryfilm": "suspense",
+    "Abenteuerfilm": "action",
+    "Liebesfilm": "drama",
+    "Science-Fiction": "orbit",
+    "Krimi": "suspense",
+    "Fantasy": "fantasy",
+    "Horrorfilm": "horror",
+    "Western": "western",
+    "Actionfilm": "action"
+  }
+}

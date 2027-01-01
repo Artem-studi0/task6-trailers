@@ -7,13 +7,12 @@
 
   <ItemGroup>
     <PackageReference Include="Bogus" Version="35.6.5" />
+    <PackageReference Include="MeltySynth" Version="2.4.1" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Controllers\" />
-    <Folder Include="DTOs\" />
-    <Folder Include="Models\" />
-    <Folder Include="Resources\" />
-    <Folder Include="Services\" />
+    <Content Include="Resources\Media\GeneralUser-GS.sf2" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Resources\Media\GeneralUser-GS-LICENSE.txt" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
+
 </Project>

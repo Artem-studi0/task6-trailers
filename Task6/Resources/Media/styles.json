@@ -1,0 +1,152 @@
+{
+  "action": {
+    "Font": "Bahnschrift",
+    "Accent": "53C4FF",
+    "LowerCaptions": false,
+    "Uppercase": true,
+    "TitleSize": 104,
+    "Tracking": 2,
+    "Grades": [
+      "cold",
+      "film"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "comedy": {
+    "Font": "Bahnschrift",
+    "Accent": "55D1FF",
+    "LowerCaptions": true,
+    "Uppercase": false,
+    "TitleSize": 104,
+    "Tracking": 0,
+    "Grades": [
+      "bright",
+      "amber"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "drama": {
+    "Font": "Georgia",
+    "Accent": "D6E4EC",
+    "LowerCaptions": true,
+    "Uppercase": false,
+    "TitleSize": 104,
+    "Tracking": 1,
+    "Grades": [
+      "film",
+      "amber"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "orbit": {
+    "Font": "Bahnschrift",
+    "Accent": "E5D08C",
+    "LowerCaptions": false,
+    "Uppercase": true,
+    "TitleSize": 104,
+    "Tracking": 5,
+    "Grades": [
+      "cold",
+      "film"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "fantasy": {
+    "Font": "Georgia",
+    "Accent": "A9DDF0",
+    "LowerCaptions": true,
+    "Uppercase": false,
+    "TitleSize": 104,
+    "Tracking": 2,
+    "Grades": [
+      "film",
+      "amber"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "suspense": {
+    "Font": "Bahnschrift",
+    "Accent": "789ACE",
+    "LowerCaptions": false,
+    "Uppercase": true,
+    "TitleSize": 104,
+    "Tracking": 3,
+    "Grades": [
+      "cold"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "horror": {
+    "Font": "Georgia",
+    "Accent": "7664C0",
+    "LowerCaptions": false,
+    "Uppercase": true,
+    "TitleSize": 104,
+    "Tracking": 1,
+    "Grades": [
+      "cold"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  },
+  "western": {
+    "Font": "Georgia",
+    "Accent": "79B9EB",
+    "LowerCaptions": true,
+    "Uppercase": true,
+    "TitleSize": 104,
+    "Tracking": 2,
+    "Grades": [
+      "amber",
+      "film"
+    ],
+    "Transitions": [
+      "fade"
+    ],
+    "Animations": [
+      "focus",
+      "rise"
+    ]
+  }
+}

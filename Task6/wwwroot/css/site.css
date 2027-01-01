@@ -1,4 +1,42 @@
-body {
-    margin: 2rem;
-    font-family: system-ui, sans-serif;
+.toolbar > div { flex: 1 0 14rem; }
+.average .form-control { flex: 0 0 5rem; }
+
+.movie { cursor: pointer; }
+.expanded .bi-chevron-down::before { transform: rotate(180deg); }
+#movies:not(.gallery) tbody:not(.expanded) .details,
+.gallery tbody:not(.expanded) :is(.about, .reviews) { display: none; }
+
+.preview span { padding: 2rem .75rem .5rem; background: linear-gradient(transparent, #000e); }
+.preview i { text-shadow: 0 1px 5px #000b; }
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    align-items: start;
+    gap: 1rem;
 }
+.gallery thead { display: none; }
+.gallery tbody { display: block; border: 1px solid var(--bs-border-color); border-radius: var(--bs-border-radius); }
+.gallery .movie { padding: .875rem 1rem 0; }
+.gallery .cast { min-height: 3em; font-size: .875rem; }
+.gallery .movie-details > * { width: 100%; }
+
+main, .gallery tbody { container-type: inline-size; }
+
+@container (max-width: 45rem) {
+    #movies:not(.gallery), tbody, .details, .details td { display: block; }
+    thead { display: none; }
+    #movies:not(.gallery) tbody { border-bottom: 1px solid var(--bs-border-color); }
+    .movie { display: grid; grid-template-columns: auto 1fr auto; gap: .25rem .5rem; padding-block: .75rem; }
+    #movies .movie > *, .gallery .details td { padding: 0; border: 0; }
+    .year { grid-area: 1 / 3; }
+    .genre, .cast { grid-column: 2 / -1; }
+}
+
+#trailer {
+    width: min(94vw, 960px, 145vh);
+    aspect-ratio: 16 / 9;
+    background: #080b10;
+}
+#trailer::backdrop { background: #080c15dc; }
+.trailer-status:not([hidden]) { display: flex; background: #080b10bb; }
